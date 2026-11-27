@@ -14,12 +14,12 @@
  */
 
 export const firebaseConfig = {
-  apiKey: "REPLACE_ME_API_KEY",
-  authDomain: "REPLACE_ME_AUTH_DOMAIN",
-  projectId: "REPLACE_ME_PROJECT_ID",
-  storageBucket: "REPLACE_ME_STORAGE_BUCKET",
-  messagingSenderId: "REPLACE_ME_MESSAGING_SENDER_ID",
-  appId: "REPLACE_ME_APP_ID",
+  apiKey: "AIzaSyChyT8NSQeXp4Db3tNdQY2Tca9upJX8ODk",
+  authDomain: "pockettutor-925ae.firebaseapp.com",
+  projectId: "pockettutor-925ae",
+  storageBucket: "pockettutor-925ae.firebasestorage.app",
+  messagingSenderId: "1095232403328",
+  appId: "1:1095232403328:web:60b459f945dd3383adb365",
 } as const;
 
 export const appCheckSiteKey = "REPLACE_ME_RECAPTCHA_ENTERPRISE_SITE_KEY";
