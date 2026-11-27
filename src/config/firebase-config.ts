@@ -22,7 +22,7 @@ export const firebaseConfig = {
   appId: "1:1095232403328:web:60b459f945dd3383adb365",
 } as const;
 
-export const appCheckSiteKey = "REPLACE_ME_RECAPTCHA_ENTERPRISE_SITE_KEY";
+export const appCheckSiteKey = "6LesczQuAAAAANMXolRq3T-zgirlB1DBp5idgNS5";
 
 export function isPlaceholderConfig(): boolean {
   return (
