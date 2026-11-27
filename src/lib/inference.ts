@@ -65,7 +65,7 @@ export interface InferenceResult {
 }
 
 /** Cloud Gemini model used by AI Logic (free-tier friendly). */
-const CLOUD_MODEL = "gemini-2.5-flash-lite";
+const CLOUD_MODEL = "gemini-3.5-flash-lite";
 
 function mapMode(mode: RequestedMode): InferenceMode {
   switch (mode) {
